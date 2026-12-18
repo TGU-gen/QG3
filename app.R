@@ -33,7 +33,7 @@ COL <- c(A = "#0072B2", D = "#D55E00", G = "#56B4E9", E = "#009E73",
 # LOGO (soubor www/logo.png je volitelný)
 # -------------------------------------------------------------------
 logo_soubor <- "logo.png"
-logo_odkaz  <- "https://www.mendelu.cz"
+logo_odkaz  <- "https://umfgz.af.mendelu.cz"
 logo_text   <- "MENDELU"
 logo_vyska  <- 36
 
@@ -294,7 +294,7 @@ ui <- navbarPage(
       10, offset = 1,
       h3("Genetické parametry: heritabilita, genetické korelace a metody jejich odhadu"),
       p("Aplikace doprovází text ", tags$i("Genetické parametry v kvantitativní genetice"),
-        ". Geny nikdy nevidíme přímo, vidíme jen fenotypy. Příbuzní jedinci ale sdílejí známou část genů, ",
+        ". Geny nikdy nevidíme přímo, vidíme jen jejich efekt na fenotypy. Příbuzní jedinci ale sdílejí známou část genů, ",
         "a proto z míry jejich podobnosti lze zpětně vypočítat složky variance, heritabilitu a genetické korelace. ",
         "Na simulacích si můžete vyzkoušet, co tyto parametry znamenají a jak spolehlivě je lze odhadnout."),
       div(class = "formula-box", HTML(paste0(
